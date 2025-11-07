@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",function(){console.log("Docker + Gulp + BrowserSync is working!"),document.querySelector("h1").addEventListener("click",function(){this.style.color="red"===this.style.color?"#3498db":"red"})});

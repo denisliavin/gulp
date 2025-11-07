@@ -1,0 +1,1 @@
+if("undefined"!=typeof window&&window.___browserSync___){let n=window.___browserSync___.socket.emit;window.___browserSync___.socket.emit=function(...e){try{return n.apply(this,e)}catch(e){if(!e.message||!e.message.includes("indexOf"))throw e;console.log("BrowserSync: Connection active")}}}
